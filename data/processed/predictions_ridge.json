@@ -1,0 +1,449 @@
+{
+    "target_forecast_year": 2027,
+    "future_forecasts": [
+        {
+            "program_name": "Геология",
+            "specialty_code": "05.03.01",
+            "faculty": "Институт географии, геологии, туризма и сервиса",
+            "predicted_passing_score": 183
+        },
+        {
+            "program_name": "География",
+            "specialty_code": "05.03.02",
+            "faculty": "Институт географии, геологии, туризма и сервиса",
+            "predicted_passing_score": 173
+        },
+        {
+            "program_name": "Картография и геоинформатика",
+            "specialty_code": "05.03.03",
+            "faculty": "Институт географии, геологии, туризма и сервиса",
+            "predicted_passing_score": 183
+        },
+        {
+            "program_name": "Экология и природопользование",
+            "specialty_code": "05.03.06",
+            "faculty": "Институт географии, геологии, туризма и сервиса",
+            "predicted_passing_score": 176
+        },
+        {
+            "program_name": "Сервис",
+            "specialty_code": "43.03.01",
+            "faculty": "Институт географии, геологии, туризма и сервиса",
+            "predicted_passing_score": 241
+        },
+        {
+            "program_name": "Туризм",
+            "specialty_code": "43.03.02",
+            "faculty": "Институт географии, геологии, туризма и сервиса",
+            "predicted_passing_score": 226
+        },
+        {
+            "program_name": "Гостиничное дело",
+            "specialty_code": "43.03.03",
+            "faculty": "Институт географии, геологии, туризма и сервиса",
+            "predicted_passing_score": 229
+        },
+        {
+            "program_name": "Педагогическое образование (с двумя профилями подготовки – География, Безопасность жизнедеятельности)",
+            "specialty_code": "44.03.05",
+            "faculty": "Институт географии, геологии, туризма и сервиса",
+            "predicted_passing_score": 197
+        },
+        {
+            "program_name": "Математика",
+            "specialty_code": "01.03.01",
+            "faculty": "Факультет математики и компьютерных наук",
+            "predicted_passing_score": 199
+        },
+        {
+            "program_name": "Математика и компьютерные науки",
+            "specialty_code": "02.03.01",
+            "faculty": "Факультет математики и компьютерных наук",
+            "predicted_passing_score": 224
+        },
+        {
+            "program_name": "Педагогическое образование (с двумя профилями подготовки – Математика, Информатика)",
+            "specialty_code": "44.03.05",
+            "faculty": "Факультет математики и компьютерных наук",
+            "predicted_passing_score": 217
+        },
+        {
+            "program_name": "Фундаментальные математика и механика",
+            "specialty_code": "01.05.01",
+            "faculty": "Факультет математики и компьютерных наук",
+            "predicted_passing_score": 209
+        },
+        {
+            "program_name": "Прикладная математика и информатика",
+            "specialty_code": "01.03.02",
+            "faculty": "Факультет компьютерных технологий и прикладной математики",
+            "predicted_passing_score": 243
+        },
+        {
+            "program_name": "Фундаментальная информатика и информационные технологии",
+            "specialty_code": "02.03.02",
+            "faculty": "Факультет компьютерных технологий и прикладной математики",
+            "predicted_passing_score": 246
+        },
+        {
+            "program_name": "Математическое обеспечение и администрирование информационных систем",
+            "specialty_code": "02.03.03",
+            "faculty": "Факультет компьютерных технологий и прикладной математики",
+            "predicted_passing_score": 249
+        },
+        {
+            "program_name": "Прикладная информатика",
+            "specialty_code": "09.03.03",
+            "faculty": "Факультет компьютерных технологий и прикладной математики",
+            "predicted_passing_score": 254
+        },
+        {
+            "program_name": "Физика",
+            "specialty_code": "03.03.02",
+            "faculty": "Физико-технический факультет",
+            "predicted_passing_score": 171
+        },
+        {
+            "program_name": "Радиофизика",
+            "specialty_code": "03.03.03",
+            "faculty": "Физико-технический факультет",
+            "predicted_passing_score": 173
+        },
+        {
+            "program_name": "Информационные системы и технологии",
+            "specialty_code": "09.03.02",
+            "faculty": "Физико-технический факультет",
+            "predicted_passing_score": 233
+        },
+        {
+            "program_name": "Радиотехника",
+            "specialty_code": "11.03.01",
+            "faculty": "Физико-технический факультет",
+            "predicted_passing_score": 181
+        },
+        {
+            "program_name": "Инфокоммуникационные технологии и системы связи",
+            "specialty_code": "11.03.02",
+            "faculty": "Физико-технический факультет",
+            "predicted_passing_score": 201
+        },
+        {
+            "program_name": "Электроника и наноэлектроника",
+            "specialty_code": "11.03.04",
+            "faculty": "Физико-технический факультет",
+            "predicted_passing_score": 193
+        },
+        {
+            "program_name": "Биотехнические системы и технологии",
+            "specialty_code": "12.03.04",
+            "faculty": "Физико-технический факультет",
+            "predicted_passing_score": 191
+        },
+        {
+            "program_name": "Химия",
+            "specialty_code": "04.03.01",
+            "faculty": "Факультет химии и высоких технологий",
+            "predicted_passing_score": 209
+        },
+        {
+            "program_name": "Техносферная безопасность",
+            "specialty_code": "20.03.01",
+            "faculty": "Факультет химии и высоких технологий",
+            "predicted_passing_score": 169
+        },
+        {
+            "program_name": "Стандартизация и метрология",
+            "specialty_code": "27.03.01",
+            "faculty": "Факультет химии и высоких технологий",
+            "predicted_passing_score": 176
+        },
+        {
+            "program_name": "Биология",
+            "specialty_code": "06.03.01",
+            "faculty": "Биологический факультет",
+            "predicted_passing_score": 210
+        },
+        {
+            "program_name": "Социология",
+            "specialty_code": "39.03.01",
+            "faculty": "Факультет истории, социологии и международных отношений",
+            "predicted_passing_score": 245
+        },
+        {
+            "program_name": "Зарубежное регионоведение",
+            "specialty_code": "41.03.01",
+            "faculty": "Факультет истории, социологии и международных отношений",
+            "predicted_passing_score": 254
+        },
+        {
+            "program_name": "Международные отношения",
+            "specialty_code": "41.03.05",
+            "faculty": "Факультет истории, социологии и международных отношений",
+            "predicted_passing_score": 268
+        },
+        {
+            "program_name": "Педагогическое образование (с двумя профилями подготовки – История, Обществознание)",
+            "specialty_code": "44.03.05",
+            "faculty": "Факультет истории, социологии и международных отношений",
+            "predicted_passing_score": 230
+        },
+        {
+            "program_name": "История",
+            "specialty_code": "46.03.01",
+            "faculty": "Факультет истории, социологии и международных отношений",
+            "predicted_passing_score": 240
+        },
+        {
+            "program_name": "Теология",
+            "specialty_code": "48.03.01",
+            "faculty": "Факультет истории, социологии и международных отношений",
+            "predicted_passing_score": 197
+        },
+        {
+            "program_name": "Юриспруденция",
+            "specialty_code": "40.03.01",
+            "faculty": "Юридический факультет",
+            "predicted_passing_score": 287
+        },
+        {
+            "program_name": "Правовое обеспечение национальной безопасности",
+            "specialty_code": "40.05.01",
+            "faculty": "Юридический факультет",
+            "predicted_passing_score": 268
+        },
+        {
+            "program_name": "Издательское дело",
+            "specialty_code": "42.03.03",
+            "faculty": "Факультет журналистики",
+            "predicted_passing_score": 244
+        },
+        {
+            "program_name": "Педагогическое образование (с двумя профилями подготовки – Русский язык, Литература)",
+            "specialty_code": "44.03.05",
+            "faculty": "Филологический факультет",
+            "predicted_passing_score": 254
+        },
+        {
+            "program_name": "Педагогическое образование (с двумя профилями подготовки – Английский язык, Немецкий язык)",
+            "specialty_code": "44.03.05",
+            "faculty": "Факультет романо-германской филологии",
+            "predicted_passing_score": 251
+        },
+        {
+            "program_name": "Лингвистика",
+            "specialty_code": "45.03.02",
+            "faculty": "Факультет романо-германской филологии",
+            "predicted_passing_score": 269
+        },
+        {
+            "program_name": "Фундаментальная и прикладная лингвистика",
+            "specialty_code": "45.03.03",
+            "faculty": "Факультет романо-германской филологии",
+            "predicted_passing_score": 272
+        },
+        {
+            "program_name": "Перевод и переводоведение",
+            "specialty_code": "45.05.01",
+            "faculty": "Факультет романо-германской филологии",
+            "predicted_passing_score": 263
+        },
+        {
+            "program_name": "Педагогическое образование (с двумя профилями подготовки – Изобразительное искусство, Компьютерная графика)",
+            "specialty_code": "44.03.05",
+            "faculty": "Художественно-графический факультет",
+            "predicted_passing_score": 219
+        },
+        {
+            "program_name": "Архитектура",
+            "specialty_code": "07.03.01",
+            "faculty": "Факультет архитектуры и дизайна",
+            "predicted_passing_score": 294
+        },
+        {
+            "program_name": "Дизайн",
+            "specialty_code": "54.03.01",
+            "faculty": "Факультет архитектуры и дизайна",
+            "predicted_passing_score": 326
+        },
+        {
+            "program_name": "Искусство костюма и текстиля",
+            "specialty_code": "54.03.03",
+            "faculty": "Факультет архитектуры и дизайна",
+            "predicted_passing_score": 284
+        },
+        {
+            "program_name": "Системный анализ и управление",
+            "specialty_code": "27.03.03",
+            "faculty": "Экономический факультет",
+            "predicted_passing_score": 230
+        },
+        {
+            "program_name": "Инноватика",
+            "specialty_code": "27.03.05",
+            "faculty": "Экономический факультет",
+            "predicted_passing_score": 221
+        },
+        {
+            "program_name": "Экономическая безопасность",
+            "specialty_code": "38.05.01",
+            "faculty": "Экономический факультет",
+            "predicted_passing_score": 266
+        },
+        {
+            "program_name": "Социальная работа",
+            "specialty_code": "39.03.02",
+            "faculty": "Факультет управления и психологии",
+            "predicted_passing_score": 202
+        },
+        {
+            "program_name": "Организация работы с молодежью",
+            "specialty_code": "39.03.03",
+            "faculty": "Факультет управления и психологии",
+            "predicted_passing_score": 215
+        },
+        {
+            "program_name": "Психолого-педагогическое образование",
+            "specialty_code": "44.03.02",
+            "faculty": "Факультет педагогики, психологии и коммуникативистики",
+            "predicted_passing_score": 203
+        },
+        {
+            "program_name": "Специальное (дефектологическое) образование",
+            "specialty_code": "44.03.03",
+            "faculty": "Факультет педагогики, психологии и коммуникативистики",
+            "predicted_passing_score": 219
+        },
+        {
+            "program_name": "Педагогическое образование (с двумя профилями подготовки – Начальное образование, Дошкольное образование)",
+            "specialty_code": "44.03.05",
+            "faculty": "Факультет педагогики, психологии и коммуникативистики",
+            "predicted_passing_score": 211
+        },
+        {
+            "program_name": "Педагогическое образование (с двумя профилями подготовки – Обществоведческое образование, Дополнительное образование)",
+            "specialty_code": "44.03.05",
+            "faculty": "Факультет педагогики, психологии и коммуникативистики",
+            "predicted_passing_score": 208
+        },
+        {
+            "program_name": "Педагогическое образование (с двумя профилями подготовки – Технологическое образование, Физика)",
+            "specialty_code": "44.03.05",
+            "faculty": "Факультет педагогики, психологии и коммуникативистики",
+            "predicted_passing_score": 184
+        },
+        {
+            "program_name": "Педагогика и психология девиантного поведения",
+            "specialty_code": "44.05.01",
+            "faculty": "Факультет педагогики, психологии и коммуникативистики",
+            "predicted_passing_score": 211
+        },
+        {
+            "program_name": "Документоведение и архивоведение",
+            "specialty_code": "46.03.02",
+            "faculty": "Факультет управления и психологии",
+            "predicted_passing_score": 206
+        },
+        {
+            "program_name": "Технология геологической разведки",
+            "specialty_code": "21.05.03",
+            "faculty": "Институт географии, геологии, туризма и сервиса",
+            "predicted_passing_score": 175
+        },
+        {
+            "program_name": "Педагогическое образование (с двумя профилями подготовки – Английский язык, Новогреческий язык)",
+            "specialty_code": "44.03.05",
+            "faculty": "Факультет романо-германской филологии",
+            "predicted_passing_score": 243
+        },
+        {
+            "program_name": "Педагогическое образование (с двумя профилями подготовки – Английский язык, Французский язык)",
+            "specialty_code": "44.03.05",
+            "faculty": "Факультет романо-германской филологии",
+            "predicted_passing_score": 252
+        },
+        {
+            "program_name": "Программная инженерия",
+            "specialty_code": "09.03.04",
+            "faculty": "Факультет компьютерных технологий и прикладной математики",
+            "predicted_passing_score": 273
+        },
+        {
+            "program_name": "Педагогическое образование (Химия)",
+            "specialty_code": "44.03.01",
+            "faculty": "Факультет химии и высоких технологий",
+            "predicted_passing_score": 176
+        },
+        {
+            "program_name": "Педагогическое образование (Биология)",
+            "specialty_code": "44.03.01",
+            "faculty": "Биологический факультет",
+            "predicted_passing_score": 201
+        },
+        {
+            "program_name": "Педагогическое образование (с двумя профилями подготовки – История, Казачество в истории России)",
+            "specialty_code": "44.03.05",
+            "faculty": "Факультет истории, социологии и международных отношений",
+            "predicted_passing_score": 215
+        },
+        {
+            "program_name": "Судебная и прокурорская деятельность",
+            "specialty_code": "40.05.04",
+            "faculty": "Юридический факультет",
+            "predicted_passing_score": 270
+        },
+        {
+            "program_name": "Педагогическое образование (с двумя профилями подготовки - Филологическое образование. Русский язык как иностранный)",
+            "specialty_code": "44.03.05",
+            "faculty": "Филологический факультет",
+            "predicted_passing_score": 245
+        },
+        {
+            "program_name": "Педагогическое образование (с двумя профилями подготовки – Английский язык, Китайский язык)",
+            "specialty_code": "44.03.05",
+            "faculty": "Факультет романо-германской филологии",
+            "predicted_passing_score": 262
+        },
+        {
+            "program_name": "Публичная политика и социальные науки",
+            "specialty_code": "41.03.06",
+            "faculty": "Факультет управления и психологии",
+            "predicted_passing_score": 244
+        },
+        {
+            "program_name": "Педагогическое образование (Начальное образование)",
+            "specialty_code": "44.03.01",
+            "faculty": "Факультет педагогики, психологии и коммуникативистики",
+            "predicted_passing_score": 212
+        },
+        {
+            "program_name": "Информационная безопасность телекоммуникационных систем",
+            "specialty_code": "10.05.02",
+            "faculty": "Физико-технический факультет",
+            "predicted_passing_score": 200
+        },
+        {
+            "program_name": "Филология (профили: Отечественная филология, Прикладная филология)",
+            "specialty_code": "45.03.01",
+            "faculty": "Филологический факультет",
+            "predicted_passing_score": 271
+        },
+        {
+            "program_name": "Филология (профили: Зарубежная филология; Прикладная филология и иностранные языки)",
+            "specialty_code": "45.03.01",
+            "faculty": "Факультет романо-германской филологии",
+            "predicted_passing_score": 271
+        },
+        {
+            "program_name": "Декоративно-прикладное искусство и народные промыслы",
+            "specialty_code": "54.03.02",
+            "faculty": "Художественно-графический факультет",
+            "predicted_passing_score": 209
+        },
+        {
+            "program_name": "Педагогическое образование (Детская педагогика и психология)",
+            "specialty_code": "44.03.01",
+            "faculty": "Факультет педагогики, психологии и коммуникативистики",
+            "predicted_passing_score": 217
+        }
+    ]
+}
